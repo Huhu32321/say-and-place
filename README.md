@@ -8,7 +8,7 @@ Click the ground in a 3D Gaussian-splat reconstruction of a real park, say *"put
 
 ## Why
 
-Mixed-reality authoring is moving from menus and gizmos to saying what you want where you are (e.g. Weng et al., 2026, on in-situ co-creation with generative AI in MR). Two things make that hard: words like *here*, *it* and *left of* only mean something together with where the user points and looks, and language models are unreliable at arithmetic and angles. This prototype asks a narrow question about the second part: **when a command needs geometry, should the model compute coordinates itself, or return references (pointer, last object, left of o1, facing the arch) that code resolves?**
+Speaking while pointing is an old idea for spatial interfaces (Bolt, 1980), and language models now let people build and edit 3D scenes by describing what they want (e.g. De La Torre et al., 2024; Weng et al., 2026). Two things make that hard: words like *here*, *it* and *left of* only mean something together with where the user points and looks, and language models are unreliable at arithmetic and angles. This prototype asks a narrow question about the second part: **when a command needs geometry, should the model compute coordinates itself, or return references (pointer, last object, left of o1, facing the arch) that code resolves?**
 
 ## Result
 
@@ -76,5 +76,7 @@ Speech input uses the Web Speech API (Chrome, Edge); the text box always works. 
 
 ## Credits
 
+- Bolt, R. A. (1980). *"Put-That-There": Voice and Gesture at the Graphics Interface.* SIGGRAPH '80.
+- De La Torre, F., Fang, C. M., Huang, H., Banburski-Fahey, A., Amores Fernandez, J., & Lanier, J. (2024). *LLMR: Real-time Prompting of Interactive Worlds using Large Language Models.* CHI 2024.
 - Weng, Ma, Reinig, Kadam, Zhao, Banić, Suzuki, & Do (2026). *Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality.*
 - [Spark](https://github.com/sparkjsdev/spark) (MIT), [three.js](https://threejs.org) (MIT). Scene: own photographs (St. Audoen's Park, Dublin), reconstructed with COLMAP and LichtFeld Studio.

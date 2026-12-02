@@ -1,0 +1,13 @@
+condition,metric,mean,min,max,runs,cases,valid,invalid
+symbolic,step_ok,0.8083,0.8000,0.8250,3,8,24,0
+symbolic,count_ok,1.0000,1.0000,1.0000,3,8,24,0
+symbolic,pos_ok,0.8333,0.8250,0.8500,3,8,24,0
+symbolic,rot_ok,0.9250,0.9250,0.9250,3,8,24,0
+symbolic,exec_error,0.0000,0.0000,0.0000,3,8,24,0
+symbolic,chain_ok,0.3750,0.3750,0.3750,3,8,24,0
+coords,step_ok,0.4833,0.4750,0.5000,3,8,24,0
+coords,count_ok,1.0000,1.0000,1.0000,3,8,24,0
+coords,pos_ok,0.7333,0.7250,0.7500,3,8,24,0
+coords,rot_ok,0.6750,0.6750,0.6750,3,8,24,0
+coords,exec_error,0.0000,0.0000,0.0000,3,8,24,0
+coords,chain_ok,0.0000,0.0000,0.0000,3,8,24,0

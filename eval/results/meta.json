@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02T00:34:13.450Z",
+  "runsPerCondition": 3,
+  "temperature": 0,
+  "modelVersions": [
+    "deepseek-flash"
+  ],
+  "conditions": [
+    {
+      "name": "symbolic",
+      "mode": "symbolic",
+      "provider": "deepseek",
+      "model": "deepseek-chat"
+    },
+    {
+      "name": "coords",
+      "mode": "coords",
+      "provider": "deepseek",
+      "model": "deepseek-chat"
+    }
+  ],
+  "metrics": [
+    "step_ok",
+    "count_ok",
+    "pos_ok",
+    "rot_ok",
+    "exec_error",
+    "chain_ok"
+  ],
+  "estimatedCostUsd": "0.0000 + unknown (model missing from core/llm/pricing.ts)",
+  "cases": {
+    "file": "eval/cases.jsonl",
+    "sha256": "d3aac7aacf670ab6a92d32e629c3c4158b4e68971becd80804a6bb1ab2f20d02",
+    "count": 8,
+    "preregistered": {
+      "commit": "1329b7bb9a016108cb8dc35e805dd6e658431b25",
+      "committedAt": "2026-12-02T00:26:39Z"
+    }
+  },
+  "mode": "live"
+}

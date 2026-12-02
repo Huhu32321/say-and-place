@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google" content="notranslate" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='none' stroke='%23e0703a' stroke-width='2.5'/%3E%3Ccircle cx='8' cy='8' r='2' fill='%23e0703a'/%3E%3C/svg%3E" />
+    <title>Say and Place</title>
+    <meta name="description" content="Furnish a 3D Gaussian-splat reconstruction of a real park by pointing and talking; a language model turns commands into edit operations." />
+    <link rel="stylesheet" href="./core/ui-kit/theme.css" />
+    <link rel="stylesheet" href="./src/app.css" />
+  </head>
+  <body translate="no">
+    <div id="view"></div>
+    <div id="loading">Loading the reconstruction (29 MB)…</div>
+    <aside id="panel">
+      <header>
+        <h1>Say and Place</h1>
+        <p class="sub">Point at the ground or an object, then say what to put there. A language model turns the command into edit operations; the app places the objects.</p>
+      </header>
+      <form id="cmdForm" autocomplete="off">
+        <input id="cmd" placeholder="Click the ground, then e.g. “put a bench here”" />
+        <button type="button" id="mic" title="Speak (Chrome / Edge)" aria-label="Speak">🎤</button>
+        <button type="submit" id="send" class="primary">Do it</button>
+      </form>
+      <div id="pointing" class="muted small"></div>
+      <div id="replayBox" hidden>
+        <p class="small">Online, this page replays a recorded session (the model's replies were recorded locally). Step through it, or run it locally to type your own commands.</p>
+        <div class="row"><button id="next" class="primary">Next step ▸</button><button id="playAll">Play all</button><button id="restart">Restart</button></div>
+        <ol id="tour"></ol>
+      </div>
+      <div id="chips"></div>
+      <div id="reply" class="reply" hidden></div>
+      <section class="hist">
+        <div class="row between"><h2>History</h2><span><button id="undo" title="Undo (Ctrl+Z)">↶ Undo</button><button id="redo" title="Redo (Ctrl+Y)">↷ Redo</button></span></div>
+        <ol id="history"></ol>
+      </section>
+      <details id="opsBox">
+        <summary>What the model returned</summary>
+        <pre id="ops"></pre>
+      </details>
+      <footer class="muted small">
+        Scene: 3D Gaussian splat of St. Audoen's Park, Dublin (own photos). Clicks hit a fitted ground plane, not the splat. <a href="https://github.com/Huhu32321/say-and-place">Code</a>
+      </footer>
+    </aside>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

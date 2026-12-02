@@ -1,0 +1,4 @@
+[
+  { "name": "symbolic", "mode": "symbolic", "provider": "deepseek", "model": "deepseek-chat" },
+  { "name": "coords", "mode": "coords", "provider": "deepseek", "model": "deepseek-chat" }
+]

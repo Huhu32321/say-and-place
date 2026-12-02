@@ -4,9 +4,7 @@ Click the ground in a 3D Gaussian-splat reconstruction of a real park, say *"put
 
 **[Try the recorded session online](https://huhu32321.github.io/say-and-place/)** (replays a session recorded with the real model; run it locally to type or speak your own commands).
 
-![A small event area furnished in the reconstruction by nine spoken commands](docs/scene.jpg)
-
-<!-- GIF goes here (≤ 8 MB), recorded with ?demo=1&autoplay -->
+![Recorded session: nine spoken-style commands furnish the reconstructed park](docs/demo.gif)
 
 ## Why
 

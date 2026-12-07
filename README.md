@@ -4,6 +4,8 @@ Click the ground in a 3D Gaussian-splat reconstruction of a real park, say *"put
 
 **[Try the recorded session online](https://huhu32321.github.io/say-and-place/)** (replays a session recorded with the real model; run it locally to type or speak your own commands).
 
+**[Watch the 1.5-minute video](https://youtu.be/1FstXeUF7RI)** (narrated walkthrough of the demo and the main result).
+
 ![Recorded session: nine spoken-style commands furnish the reconstructed park](docs/demo.gif)
 
 ## Why
@@ -80,3 +82,7 @@ Speech input uses the Web Speech API (Chrome, Edge); the text box always works. 
 - De La Torre, F., Fang, C. M., Huang, H., Banburski-Fahey, A., Amores Fernandez, J., & Lanier, J. (2024). *LLMR: Real-time Prompting of Interactive Worlds using Large Language Models.* CHI 2024.
 - Weng, Ma, Reinig, Kadam, Zhao, Banić, Suzuki, & Do (2026). *Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality.*
 - [Spark](https://github.com/sparkjsdev/spark) (MIT), [three.js](https://threejs.org) (MIT). Scene: own photographs (St. Audoen's Park, Dublin), reconstructed with COLMAP and LichtFeld Studio.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
